@@ -11,7 +11,6 @@ The application integrates the Open Library API for book discovery and uses Dock
 
 - Course: IT 120 — Integrative Programming and Technologies 2
 - Project: Dockerized Application — Containerization and Deployment of a Web-Based System Using Docker
-- Project Option: Option 2 — Development of a New Web-Based System
 - Software Design Pattern: Model-View-Controller (MVC)
 
 ## System Features
