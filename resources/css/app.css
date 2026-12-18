@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --color-cream: #F8F5EF;
+    --color-beige: #E8DFD1;
+    --color-mocha: #8B7355;
+    --color-sage: #829B87;
+    --color-rose: #B77D8B;
+    --color-espresso: #3E352D;
+    --color-white: #FFFFFF;
+    --color-muted: #746A60;
+    --color-border: #E5DDD2;
+
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
+
+::selection {
+    background-color: var(--color-beige);
+    color: var(--color-espresso);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #C7B8A5;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-mocha);
+}
+
+[x-cloak] {
+    display: none !important;
+}
